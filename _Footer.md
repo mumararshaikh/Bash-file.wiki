@@ -1,3 +1,3 @@
-Powered by [GitHub]<https://github.com/>
+Hosted on [GitHub](https://github.com/)
 
-Contact : [Mail me]<mailto:mumararshaikh@gmail.com>
+Contact : For any Query [Mail me](mailto:mumararshaikh@gmail.com)
